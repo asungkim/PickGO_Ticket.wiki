@@ -186,6 +186,25 @@ if (a == 0) {
 ### 🔹DTO
 
 1. 도메인 DTO 말고 Entity를 공유
+    
+    ```java
+    @GetMapping("/{id}")
+    public RsData<**ExampleDetailResponse**> get(@PathVariable("id") Long id) {
+    	**ExampleDetailResponse** response = exampleService.getDetail(id);
+    	return RsData.from(SUCCESS, response);
+    }
+    
+    @Transactional(readOnly = true)
+    public **ExampleDetailResponse** getDetail(Long id) {
+    	Example example = getEntity(id);
+    	return **ExampleDetailResponse**.from(example);
+    }
+    
+    private Example getEntity(Long id) {
+    	return exampleRepository.findById(id).orElseThrow(() -> new BusinessException(NOT_FOUND));
+    }
+    ```
+    
     - PostDto, PostWithPerformanceDto 같은 엔티티와 대응되는 Dto를 별도로 생성하지 않는다.
     - 컨트롤러 메서드와 매핑되는 서비스 메서드 작성 (서비스에서 응답 DTO로 미리 변환하고 컨트롤러에 반환)
     - 추가로 필요한 서비스 메서드 작성(메서드끼리 데이터 공유가 필요하면 Entity 적극 사용)
