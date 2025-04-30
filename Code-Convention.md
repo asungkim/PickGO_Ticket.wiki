@@ -189,15 +189,15 @@ if (a == 0) {
     
     ```java
     @GetMapping("/{id}")
-    public RsData<**ExampleDetailResponse**> get(@PathVariable("id") Long id) {
-    	**ExampleDetailResponse** response = exampleService.getDetail(id);
+    public RsData<ExampleDetailResponse> get(@PathVariable("id") Long id) {
+    	ExampleDetailResponse response = exampleService.getDetail(id);
     	return RsData.from(SUCCESS, response);
     }
     
     @Transactional(readOnly = true)
-    public **ExampleDetailResponse** getDetail(Long id) {
+    public ExampleDetailResponse getDetail(Long id) {
     	Example example = getEntity(id);
-    	return **ExampleDetailResponse**.from(example);
+    	return ExampleDetailResponse.from(example);
     }
     
     private Example getEntity(Long id) {
