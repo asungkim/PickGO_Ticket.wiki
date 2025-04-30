@@ -185,9 +185,12 @@ if (a == 0) {
 
 ### 🔹DTO
 
-1. Service에서 사용되는 DTO(Service에서 Controller로 반환할 데이터 형식)
-    - PostDto < Post 데이터만
-    - PostWithPerformanceDto < Post, Performance 데이터
+1. 도메인 DTO 말고 Entity를 공유
+    - PostDto, PostWithPerformanceDto 같은 엔티티와 대응되는 Dto를 별도로 생성하지 않는다.
+    - 컨트롤러 메서드와 매핑되는 서비스 메서드 작성 (서비스에서 응답 DTO로 미리 변환하고 컨트롤러에 반환)
+    - 추가로 필요한 서비스 메서드 작성(메서드끼리 데이터 공유가 필요하면 Entity 적극 사용)
 2. Controller에서 반환할 DTO
     - ~~SimpleResponse ← 리스트 데이터(목록 페이지)
     - ~~DetailResponse ← 상세 데이터(상세 페이지)
+    - PostSimpleResponse
+    - PostDetailResponse
