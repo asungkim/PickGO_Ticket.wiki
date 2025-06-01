@@ -213,3 +213,98 @@ if (a == 0) {
     - ~~DetailResponse ← 상세 데이터(상세 페이지)
     - PostSimpleResponse
     - PostDetailResponse
+
+### 🔹ApiPath관련
+
+- 하나일때는 {id}
+- 하나이상일때는 {postId}와 같이 사용
+
+공통객체
+
+- RsData 형식
+    - 성공: 상태, 메시지, 데이터
+        
+        성공(페이징)
+        
+        ```json
+        {
+        	"code": 200,
+        	"message": "요청이 성공했습니다.",
+        	"data": {
+        		"items": [
+        			{
+        				"id" : 1,
+        				"title" : "게시글 제목",
+        				"venue" : "공연 장소",
+        				"startDate" : "2025-04-29T14:30:45",
+        				"endDate" : "2025-04-30T14:30:45",
+        				"poster" : "포스터 url"
+        			},
+        			{
+        				"id" : 2,
+        				"title" : "게시글 제목",
+        				"venue" : "공연 장소",
+        				"startDate" : "2025-04-29T14:30:45",
+        				"endDate" : "2025-04-30T14:30:45",
+        				"poster" : "포스터 url"
+        			}
+        		],
+        		"page": 1,
+        		"size": 10,
+        		"totalPages": 1,
+        		"totalElements": 2
+        	}
+        }
+        ```
+        
+        성공(상세)
+        
+        ```json
+        {
+        	"code": 200,
+        	"message": "요청이 성공했습니다.",
+        	"data": {
+        		"items": [
+        			{
+        				"postId" : 1,
+        				"title" : "게시글 제목",
+        				"venue" : "공연 장소",
+        				"startDate" : "2025-04-29T14:30:45",
+        				"endDate" : "2025-04-30T14:30:45",
+        				"poster" : "포스터 url"
+        			},
+        			{
+        				"postId" : 2,
+        				"title" : "게시글 제목",
+        				"venue" : "공연 장소",
+        				"startDate" : "2025-04-29T14:30:45",
+        				"endDate" : "2025-04-30T14:30:45",
+        				"poster" : "포스터 url"
+        			}
+        		],
+        		"page": 1,
+        		"size": 10,
+        		"totalPages": 1,
+        		"totalElements": 2
+        	}
+        }
+        ```
+        
+    - 에러 response: 상태, 코드, 메시지
+        
+        실패
+        
+        ```json
+        {
+        	"code" : 404,
+        	"message" : "리소스가 존재하지 않습니다.",
+        	"data" : null
+        }
+        ```
+        
+- PageDto
+    - items
+    - page
+    - totalElements
+    - totalPages
+    - size
