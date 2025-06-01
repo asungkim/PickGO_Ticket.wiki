@@ -199,7 +199,7 @@ https://web4-5-serversos-be.pages.dev
 ## API 명세
 [Swagger 문서 바로가기](https://api.team2.pick-go.shop/swagger-ui/index.html)
 
-[API 명세 Wiki 바로가기](https://github.com/prgrms-web-devcourse-final-project/WEB4_5_ServerSOS_BE/wiki/API)
+[API 명세 Wiki 바로가기](https://github.com/prgrms-web-devcourse-final-project/WEB4_5_ServerSOS_BE/wiki/API-명세)
 
 ## 협업 규칙
 
