@@ -246,4 +246,4 @@ https://web4-5-serversos-be.pages.dev
 [Canva](https://)
 
 ### 시연 영상
-[Youtube](https://youtube.com)
+[Youtube](https://youtu.be/vcHmAY6IW9I)
