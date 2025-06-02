@@ -105,11 +105,12 @@ https://web4-5-serversos-be.pages.dev
 ---
 
 ## ERD
-![PickGO ERD](attachment:1e12f0d5-b17e-43ac-8370-0f80a1245eeb:image.png)
+![ERD_server_sos](https://github.com/user-attachments/assets/974bddbc-2775-4e06-b65d-72f768fd1e4c)
+
 
 ## 시스템 아키텍처
+![image](https://github.com/user-attachments/assets/810f75a4-2436-4895-95e2-a733b4b60c70)
 
-![PickGO Architecture](attachment:1e12f0d5-b17e-43ac-8370-0f80a1245eeb:image.png)
 
 ### 전체 흐름 요약
 
@@ -150,8 +151,9 @@ https://web4-5-serversos-be.pages.dev
 
 [📘 상세 위키 보기](https://github.com/prgrms-web-devcourse-final-project/WEB4_5_ServerSOS_BE/wiki/%EB%8C%80%EA%B8%B0%EC%97%B4-%EA%B5%AC%ED%98%84)
 
-![Queue Overview](attachment:34e4af81-3e05-4278-9a60-20ba1ab10e25:image.png)
-![Queue State Flow](attachment:c4731713-6c79-4518-bee7-49314b24d61f:image.png)
+![Queue Overview](https://github.com/user-attachments/assets/0975af57-8f3a-40db-93bd-3c1b376543a7)
+![Queue State Flow](https://github.com/user-attachments/assets/8cbc3a20-416d-4a20-91f4-bfc27ac6b4e6)
+
 
 - **Redis Sorted Set**: 사용자 대기 순서 저장
 - **Redis Stream**: 대기 상태 메시지 발행
