@@ -243,7 +243,7 @@ https://web4-5-serversos-be.pages.dev
 [컨벤션 Wiki 바로가기](https://github.com/prgrms-web-devcourse-final-project/WEB4_5_ServerSOS_BE/wiki/Code-Convention)
 
 ### 발표 자료
-[Canva](https://)
+[Canva](https://www.canva.com/design/DAGnMYYVAdM/kjcLF6v-9U2ETx7J82fTYg/view?utm_content=DAGnMYYVAdM&utm_campaign=designshare&utm_medium=link&utm_source=viewer)
 
 ### 시연 영상
 [Youtube](https://youtu.be/vcHmAY6IW9I)
